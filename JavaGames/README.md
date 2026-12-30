@@ -7,6 +7,7 @@ Ten small, standalone console games for Java 21. Each game has its own main meth
 Install a JDK (21 or newer), then open a terminal in this folder.
 
 ```sh
+mkdir out
 javac -d out src/*.java
 java -cp out NumberGuess
 ```
